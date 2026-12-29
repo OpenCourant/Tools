@@ -1189,7 +1189,7 @@ void csvFileWrite(char* csvFilename,char* titleFilename,int *nbglobVar,int *nbPa
     char buffer[11];
     float *tmpImpulse;
     int outpuType = 0;
-    int nbData = *cptData / *nbTimeStep ;
+    int nbData = (*cptData - 1) / *nbTimeStep ;
     int *isImpulse;
 
     FILE *titlesFile=fopen(titleFilename,"r");
